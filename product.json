@@ -1,0 +1,12 @@
+{
+  "PK": {"S": "PRODUCT#test-001"},
+  "SK": {"S": "METADATA"},
+  "id": {"S": "test-001"},
+  "name": {"S": "Organic Red Apples"},
+  "sku": {"S": "APP-001-RED"},
+  "category": {"S": "Produce"},
+  "price": {"N": "4.99"},
+  "quantity": {"N": "75"},
+  "image": {"S": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=200&q=80"},
+  "promotion_code": {"S": ""}
+}

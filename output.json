@@ -1,0 +1,1 @@
+{"statusCode": 200, "headers": {"Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "Content-Type, Authorization", "Access-Control-Allow-Methods": "OPTIONS,POST,GET"}, "body": "{\"total_users\": 3, \"total_water_consumed\": 133278.5, \"online_devices\": 1, \"offline_devices\": 0, \"total_devices\": 1}"}

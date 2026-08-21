@@ -1,0 +1,13 @@
+[
+  {
+    "IpProtocol": "tcp",
+    "FromPort": 3306,
+    "ToPort": 3306,
+    "UserIdGroupPairs": [
+      {
+        "GroupId": "sg-0e1ae4a27008c652a",
+        "Description": "Allow MySQL traffic from EKS worker nodes"
+      }
+    ]
+  }
+]

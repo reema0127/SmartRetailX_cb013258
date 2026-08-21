@@ -1,0 +1,93 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: smartretailx-ingress
+  namespace: default
+  annotations:
+    kubernetes.io/ingress.class: alb
+    alb.ingress.kubernetes.io/scheme: internet-facing
+    alb.ingress.kubernetes.io/target-type: ip
+    alb.ingress.kubernetes.io/listen-ports: '[{"HTTP": 80}]'
+    alb.ingress.kubernetes.io/group.name: smartretailx
+spec:
+  rules:
+  - http:
+      paths:
+      # Swagger UI Documentation Endpoints for Chapter 4 Testing & Architectural Evidence
+      - path: /docs/products
+        pathType: Prefix
+        backend:
+          service:
+            name: product-service
+            port:
+              number: 3000
+      - path: /docs/orders
+        pathType: Prefix
+        backend:
+          service:
+            name: order-service
+            port:
+              number: 8000
+      - path: /docs/payments
+        pathType: Prefix
+        backend:
+          service:
+            name: payment-service
+            port:
+              number: 8080
+      - path: /docs/users
+        pathType: Prefix
+        backend:
+          service:
+            name: user-service
+            port:
+              number: 5000
+      - path: /docs/notifications
+        pathType: Prefix
+        backend:
+          service:
+            name: notification-service
+            port:
+              number: 9000
+      - path: /docs
+        pathType: Prefix
+        backend:
+          service:
+            name: product-service
+            port:
+              number: 3000
+      - path: /api/v1/products
+        pathType: Prefix
+        backend:
+          service:
+            name: product-service
+            port:
+              number: 3000
+      - path: /api/v1/orders
+        pathType: Prefix
+        backend:
+          service:
+            name: order-service
+            port:
+              number: 8000
+      - path: /api/v1/payments
+        pathType: Prefix
+        backend:
+          service:
+            name: payment-service
+            port:
+              number: 8080
+      - path: /api/v1/users
+        pathType: Prefix
+        backend:
+          service:
+            name: user-service
+            port:
+              number: 5000
+      - path: /api/v1/admin
+        pathType: Prefix
+        backend:
+          service:
+            name: admin-service
+            port:
+              number: 5001

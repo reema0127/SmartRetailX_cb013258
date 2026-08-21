@@ -1,0 +1,74 @@
+# Environment and Secrets
+*.env
+.env*
+!.env.example
+*.pem
+*.key
+*.crt
+*.pfx
+AmazonRootCA1.pem
+cert.pem
+private.key
+
+# Kubernetes plaintext secrets
+k8s/email-secret.yaml
+k8s/aws-credentials.yaml
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform.lock.hcl
+schema.json
+*state*.json
+*terraform-state*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+*.zip
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database & SQLite
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FreshFlow Manager | SmartRetailX</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <!-- Phosphor Icons & Chart.js -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        /* ── New SmartRetailX Navy/Blue Palette ── */
+                        "primary":                    "#1E3A8A",
+                        "primary-hover":              "#172554",
+                        "accent":                     "#3B82F6",
+                        "light-accent":               "#DBEAFE",
+                        "background":                 "#F5F7FA",
+                        "surface":                    "#FFFFFF",
+                        "border":                     "#E2E8F0",
+                        "main-text":                  "#172033",
+                        "secondary-text":             "#64748B",
+
+                        /* ── Semantic aliases (used by existing JSX class names) ── */
+                        "on-primary":                 "#FFFFFF",
+                        "primary-container":          "#DBEAFE",
+                        "on-primary-container":       "#1E3A8A",
+                        "on-primary-fixed":           "#172033",
+                        "on-primary-fixed-variant":   "#1E3A8A",
+                        "primary-fixed":              "#DBEAFE",
+                        "primary-fixed-dim":          "#3B82F6",
+                        "inverse-primary":            "#3B82F6",
+                        "surface-tint":               "#1E3A8A",
+
+                        "secondary":                  "#3B82F6",
+                        "on-secondary":               "#FFFFFF",
+                        "secondary-container":        "#3B82F6",
+                        "on-secondary-container":     "#FFFFFF",
+                        "secondary-fixed":            "#DBEAFE",
+                        "secondary-fixed-dim":        "#93C5FD",
+                        "on-secondary-fixed":         "#172033",
+                        "on-secondary-fixed-variant": "#1E3A8A",
+
+                        "tertiary":                   "#0EA5E9",
+                        "on-tertiary":                "#FFFFFF",
+                        "tertiary-container":         "#BAE6FD",
+                        "on-tertiary-container":      "#0C4A6E",
+                        "tertiary-fixed":             "#E0F2FE",
+                        "tertiary-fixed-dim":         "#7DD3FC",
+                        "on-tertiary-fixed":          "#0C4A6E",
+                        "on-tertiary-fixed-variant":  "#075985",
+
+                        "error":                      "#EF4444",
+                        "on-error":                   "#FFFFFF",
+                        "error-container":            "#FEE2E2",
+                        "on-error-container":         "#991B1B",
+
+                        "on-background":              "#172033",
+                        "on-surface":                 "#172033",
+                        "on-surface-variant":         "#64748B",
+                        "surface-variant":            "#E2E8F0",
+                        "surface-container-lowest":   "#FFFFFF",
+                        "surface-container-low":      "#F8FAFC",
+                        "surface-container":          "#F1F5F9",
+                        "surface-container-high":     "#E2E8F0",
+                        "surface-container-highest":  "#CBD5E1",
+                        "surface-dim":                "#CBD5E1",
+                        "surface-bright":             "#FFFFFF",
+
+                        "outline":                    "#94A3B8",
+                        "outline-variant":            "#CBD5E1",
+                        "inverse-surface":            "#1E293B",
+                        "inverse-on-surface":         "#F8FAFC",
+
+                        brand: {
+                          50:  '#EFF6FF',
+                          100: '#DBEAFE',
+                          200: '#BFDBFE',
+                          300: '#93C5FD',
+                          400: '#60A5FA',
+                          500: '#3B82F6',
+                          600: '#2563EB',
+                          700: '#1D4ED8',
+                          800: '#1E40AF',
+                          900: '#1E3A8A',
+                          950: '#172554',
+                        },
+                        danger: {
+                          50:  '#FEF2F2',
+                          100: '#FEE2E2',
+                          500: '#EF4444',
+                          600: '#DC2626',
+                        },
+                        warning: {
+                          50:  '#FFFBEB',
+                          100: '#FEF3C7',
+                          500: '#F59E0B',
+                          600: '#D97706',
+                        }
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.375rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "2xl": "1.25rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Inter", "sans-serif"],
+                        "label-md":    ["Inter", "sans-serif"],
+                        "headline-md": ["Inter", "sans-serif"],
+                        "body-md":     ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        };
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
